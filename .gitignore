@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Data & raw scraped HTML (keep directory structure, exclude large raw/processed datasets)
+data/*.csv
+data/*.json
+raw_html/
+!data/.gitkeep
+
+# Figures / logs / checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.log
+.DS_Store
+Thumbs.db
